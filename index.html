@@ -8,7 +8,7 @@
     <meta name="author" content="Javier Fernando López Flores">
     <meta name="robots" content="index, follow">
     <meta property="og:title" content="Fernando López · Desarrollador de software potenciado con IA">
-    <meta property="og:description" content="Mi evolución en 5 niveles: del PC de escritorio al software con IA.">
+    <meta property="og:description" content="Mi evolución en 6 niveles: del PC de escritorio al software con IA.">
     <meta name="theme-color" content="#060f1c">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -30,7 +30,7 @@
                 <a href="#inicio" class="active">Inicio</a>
                 <a href="#nivel-1">Mi historia</a>
                 <a href="#nivel-3">Proyectos</a>
-                <a href="#nivel-5">IA</a>
+                <a href="#nivel-6">IA</a>
                 <a href="#servicios">Servicios</a>
                 <a href="#contacto">Contacto</a>
             </nav>
@@ -85,9 +85,10 @@
                 <defs>
                     <linearGradient id="cable-grad" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="1000">
                         <stop offset="0%" stop-color="#39ff88"/>
-                        <stop offset="25%" stop-color="#ffb020"/>
-                        <stop offset="50%" stop-color="#00abf0"/>
-                        <stop offset="75%" stop-color="#a78bfa"/>
+                        <stop offset="20%" stop-color="#ffb020"/>
+                        <stop offset="40%" stop-color="#00abf0"/>
+                        <stop offset="60%" stop-color="#ffd166"/>
+                        <stop offset="80%" stop-color="#a78bfa"/>
                         <stop offset="100%" stop-color="#ff5fd2"/>
                     </linearGradient>
                     <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
@@ -101,7 +102,7 @@
             </svg>
 
             <!-- NIVEL 01 -->
-            <article class="level" id="nivel-1" style="--lv:#39ff88" data-level="NIVEL 01/05 · EL INICIO">
+            <article class="level" id="nivel-1" style="--lv:#39ff88" data-level="NIVEL 01/06 · EL INICIO">
                 <div class="level-node"><span>01</span></div>
                 <div class="level-device">
                     <div class="dev-crt">
@@ -109,8 +110,8 @@
                             <div class="screen screen-crt">
 <pre class="term" data-type><span class="p">C:\&gt;</span> echo "Hola mundo"
 Hola mundo
-<span class="p">C:\&gt;</span> git init
-Repositorio creado.
+<span class="p">C:\&gt;</span> svn commit -m "v1"
+Revisión 1 confirmada.
 <span class="p">C:\&gt;</span> start index.html
 <span class="ok">¡Funciona!</span></pre>
                             </div>
@@ -124,13 +125,13 @@ Repositorio creado.
                 <div class="level-info">
                     <span class="level-tag">Nivel 01 · El inicio</span>
                     <h2>Todo empezó en un PC de escritorio</h2>
-                    <p>Cursos, prueba y error, y la primera página que funcionó. Ahí aprendí que programar es resolver problemas, una línea a la vez.</p>
-                    <ul class="chips"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Git y GitHub</li></ul>
+                    <p>Cursos, prueba y error, y la primera página que funcionó, versionada con TortoiseSVN. Ahí aprendí que programar es resolver problemas, una línea a la vez.</p>
+                    <ul class="chips"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>TortoiseSVN</li></ul>
                 </div>
             </article>
 
             <!-- NIVEL 02 -->
-            <article class="level reverse" id="nivel-2" style="--lv:#ffb020" data-level="NIVEL 02/05 · LOS DATOS">
+            <article class="level reverse" id="nivel-2" style="--lv:#ffb020" data-level="NIVEL 02/06 · LOS DATOS">
                 <div class="level-node"><span>02</span></div>
                 <div class="level-device">
                     <div class="dev-db">
@@ -158,7 +159,7 @@ Repositorio creado.
             </article>
 
             <!-- NIVEL 03 -->
-            <article class="level" id="nivel-3" style="--lv:#00abf0" data-level="NIVEL 03/05 · FULL STACK">
+            <article class="level" id="nivel-3" style="--lv:#00abf0" data-level="NIVEL 03/06 · FULL STACK">
                 <div class="level-node"><span>03</span></div>
                 <div class="level-device">
                     <div class="dev-laptop">
@@ -180,8 +181,8 @@ productos = <span class="t">signal</span>&lt;<span class="t">Producto</span>[]&g
                 <div class="level-info">
                     <span class="level-tag">Nivel 03 · Full stack</span>
                     <h2>De la página al sistema completo</h2>
-                    <p>Pasé a construir sistemas de punta a punta: API en .NET, interfaz en Angular y base de datos, todo conectado.</p>
-                    <ul class="chips"><li>.NET (C#)</li><li>Web API</li><li>Dapper</li><li>Angular</li><li>Angular Material</li><li>Responsive</li></ul>
+                    <p>Pasé a construir sistemas de punta a punta: aplicaciones MVC, APIs con microservicios en .NET, interfaz en Angular y base de datos, todo conectado y versionado con Git y GitHub.</p>
+                    <ul class="chips"><li>.NET (C#)</li><li>MVC</li><li>Web API</li><li>Microservicios</li><li>Dapper</li><li>Angular</li><li>Angular Material</li><li>Git y GitHub</li></ul>
                     <div class="mini-projects">
                         <a href="https://github.com/FernandoLF/SistemaInventario" target="_blank" rel="noopener"><i class='bx bx-store'></i><span><b>Sistema de Inventario</b>Usuarios, roles y stock</span></a>
                         <a href="https://github.com/FernandoLF/CentroMedico-Complete" target="_blank" rel="noopener"><i class='bx bx-plus-medical'></i><span><b>Centro Médico</b>BD, API y .NET MVC</span></a>
@@ -192,8 +193,37 @@ productos = <span class="t">signal</span>&lt;<span class="t">Producto</span>[]&g
             </article>
 
             <!-- NIVEL 04 -->
-            <article class="level reverse" id="nivel-4" style="--lv:#a78bfa" data-level="NIVEL 04/05 · EN LA EMPRESA">
+            <article class="level reverse" id="nivel-4" style="--lv:#ffd166" data-level="NIVEL 04/06 · SECTOR FINANCIERO">
                 <div class="level-node"><span>04</span></div>
+                <div class="level-device">
+                    <div class="dev-bank">
+                        <div class="card-cc">
+                            <span class="cc-chip"></span>
+                            <span class="cc-wave"><i class='bx bx-wifi'></i></span>
+                            <span class="cc-num">4567 •••• •••• 0142</span>
+                            <span class="cc-name">TARJETA DE CRÉDITO</span>
+                        </div>
+                        <div class="screen screen-bank">
+<pre class="term" data-type><span class="p">ACH&gt;</span> lote de pagos
+<span class="ok">✓ compensado</span>
+<span class="p">IFT&gt;</span> transferencia
+<span class="ok">✓ aplicada</span>
+<span class="p">TC&gt;</span>  autorización
+<span class="ok">✓ aprobada</span></pre>
+                        </div>
+                    </div>
+                </div>
+                <div class="level-info">
+                    <span class="level-tag">Nivel 04 · Sector financiero</span>
+                    <h2>Sistemas donde cada dato y cada centavo cuentan</h2>
+                    <p>Trabajé en entidades financieras y bancos, en sistemas de pagos y transferencias ACH, IFT y tarjetas de crédito.</p>
+                    <ul class="chips"><li>ACH</li><li>IFT</li><li>Tarjetas de crédito</li><li>Bancos y entidades financieras</li></ul>
+                </div>
+            </article>
+
+            <!-- NIVEL 05 -->
+            <article class="level" id="nivel-5" style="--lv:#a78bfa" data-level="NIVEL 05/06 · FARMACÉUTICA">
+                <div class="level-node"><span>05</span></div>
                 <div class="level-device">
                     <div class="dev-desk">
                         <div class="mon mon-side">
@@ -221,9 +251,9 @@ productos = <span class="t">signal</span>&lt;<span class="t">Producto</span>[]&g
                     </div>
                 </div>
                 <div class="level-info">
-                    <span class="level-tag">Nivel 04 · En la empresa</span>
-                    <h2>Sistemas que ordenan la operación real</h2>
-                    <p>En la industria farmacéutica construyo una plataforma de inteligencia operativa que integra el ERP con módulos propios, y la llevo de DEV a QA y a producción.</p>
+                    <span class="level-tag">Nivel 05 · Industria farmacéutica</span>
+                    <h2>Sistemas que ordenan la operación de planta y bodega</h2>
+                    <p>Hoy, en la industria farmacéutica, construyo una plataforma de inteligencia operativa que integra el ERP con módulos propios, y la llevo de DEV a QA y a producción.</p>
                     <div class="mini-cards">
                         <div><i class='bx bx-package'></i><b>WMS · Bodega</b><span>Compras, ubicaciones, tarimas con QR, picking, cuarentena y conteos, desde el teléfono en piso.</span></div>
                         <div><i class='bx bx-line-chart'></i><b>Inteligencia de mercado</b><span>Millones de registros al mes, clasificados por reglas y listos para Power BI.</span></div>
@@ -233,9 +263,9 @@ productos = <span class="t">signal</span>&lt;<span class="t">Producto</span>[]&g
                 </div>
             </article>
 
-            <!-- NIVEL 05 -->
-            <article class="level" id="nivel-5" style="--lv:#ff5fd2" data-level="NIVEL 05/05 · SOFTWARE CON IA">
-                <div class="level-node"><span>05</span></div>
+            <!-- NIVEL 06 -->
+            <article class="level reverse" id="nivel-6" style="--lv:#ff5fd2" data-level="NIVEL 06/06 · SOFTWARE CON IA">
+                <div class="level-node"><span>06</span></div>
                 <div class="level-device">
                     <div class="dev-ai">
                         <div class="ai-orb" data-red-neuronal data-color="#ff5fd2" data-color2="#9fe8ff"></div>
@@ -249,7 +279,7 @@ productos = <span class="t">signal</span>&lt;<span class="t">Producto</span>[]&g
                     </div>
                 </div>
                 <div class="level-info">
-                    <span class="level-tag">Nivel 05 · Hoy</span>
+                    <span class="level-tag">Nivel 06 · Hoy</span>
                     <h2>Construyo software aplicando mi conocimiento e IA</h2>
                     <p>Trabajo con agentes de IA que me ayudan a analizar, escribir, revisar y probar código. Yo pongo el criterio y el conocimiento del negocio; la IA, la velocidad.</p>
                     <ul class="chips"><li>Claude Code</li><li>Agentes que revisan y prueban</li><li>Del requerimiento al código más rápido</li><li class="dashed">Python (Django) en crecimiento</li></ul>
@@ -260,14 +290,13 @@ productos = <span class="t">signal</span>&lt;<span class="t">Producto</span>[]&g
         <!-- ============ MAPA ============ -->
         <section class="section" id="mapa">
             <h2 class="heading">El mapa de <span>cada proyecto</span></h2>
-            <p class="section-intro">Así recorro cada sistema que construyo, de la idea a producción.</p>
+            <p class="section-intro">Así recorro cada sistema que construyo, del análisis a la implementación.</p>
             <ol class="map">
-                <li class="here"><i class='bx bx-bulb'></i><b>Idea</b><span>Escucho tu proceso</span><em>Tu proyecto empieza aquí</em></li>
-                <li><i class='bx bx-palette'></i><b>Diseño</b><span>Pantallas y reglas claras</span></li>
-                <li><i class='bx bx-data'></i><b>Base de datos</b><span>El corazón del sistema</span></li>
+                <li class="here"><i class='bx bx-search-alt'></i><b>Análisis</b><span>Entiendo tu proceso y tus reglas</span><em>Tu proyecto empieza aquí</em></li>
+                <li><i class='bx bx-palette'></i><b>Diseño</b><span>Pantallas y base de datos</span></li>
                 <li><i class='bx bx-code-alt'></i><b>Desarrollo</b><span>.NET + Angular + IA</span></li>
-                <li><i class='bx bx-check-shield'></i><b>Pruebas</b><span>Escritorio y teléfono</span></li>
-                <li><i class='bx bx-rocket'></i><b>Producción</b><span>DEV → QA → PROD</span></li>
+                <li><i class='bx bx-check-shield'></i><b>Pruebas</b><span>Pruebas de funcionalidad</span></li>
+                <li><i class='bx bx-rocket'></i><b>Implementación</b><span>DEV → QA → PROD</span></li>
             </ol>
         </section>
 
@@ -280,6 +309,7 @@ productos = <span class="t">signal</span>&lt;<span class="t">Producto</span>[]&g
                 <article class="card"><i class='bx bx-globe'></i><h4>Sitios informativos</h4><p>Tu empresa en internet, rápida y lista para verse bien en el teléfono.</p></article>
                 <article class="card"><i class='bx bx-cart'></i><h4>Tiendas en línea</h4><p>Catálogo, pedidos y pagos para vender todos los días.</p></article>
                 <article class="card"><i class='bx bx-calendar-check'></i><h4>Citas y gestión</h4><p>Sistemas para salones de belleza y clínicas médicas u odontológicas.</p></article>
+                <article class="card card-ia"><i class='bx bx-brain'></i><h4>Implementación de IA</h4><p>Te apoyamos a llevar la IA a tu negocio: asistentes, automatización de tareas y análisis de tus datos.</p></article>
             </div>
             <div class="cta">
                 <p>¿Tienes un proceso que hoy vive en <strong>Excel o en papel</strong>? <span>Lo convertimos en un sistema.</span></p>

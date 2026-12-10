@@ -914,6 +914,48 @@ ul, ol { list-style: none; }
     letter-spacing: 1px;
 }
 
+/* Banner de KódIA */
+.kodia {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    align-items: center;
+    gap: 28px;
+    max-width: 1150px;
+    margin: 30px auto 50px;
+    padding: 28px 32px;
+    border-radius: 18px;
+    background:
+        radial-gradient(circle at 0 0, rgba(34, 211, 238, .25), transparent 45%),
+        radial-gradient(circle at 100% 100%, rgba(255, 122, 89, .2), transparent 45%),
+        #0b1430;
+    border: 1px solid rgba(34, 211, 238, .4);
+    box-shadow: 0 20px 50px rgba(0, 0, 0, .35);
+    transition: transform .3s, box-shadow .3s, border-color .3s;
+}
+
+.kodia:hover { transform: translateY(-4px); border-color: #22d3ee; box-shadow: 0 24px 60px rgba(34, 211, 238, .18); }
+
+.kodia-logo { font-size: clamp(2rem, 4vw, 2.8rem); font-weight: 800; letter-spacing: -1px; }
+.kodia-logo b { background: linear-gradient(90deg, #22d3ee, #8b5cf6); -webkit-background-clip: text; background-clip: text; color: transparent; }
+
+.kodia-text { color: var(--muted); font-size: .95rem; }
+.kodia-text strong { display: block; color: var(--text); font-size: 1.1rem; margin-bottom: 4px; }
+
+.kodia-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 12px 22px;
+    border-radius: 999px;
+    background: #ff7a59;
+    color: #0b1430;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.kodia-btn i { font-size: 1.3rem; transition: transform .3s; }
+.kodia:hover .kodia-btn i { transform: translateX(4px); }
+
 /* Tarjetas de servicios */
 .cards {
     display: grid;
@@ -1111,6 +1153,8 @@ ul, ol { list-style: none; }
 
     .map { grid-template-columns: repeat(2, 1fr); padding: 26px 16px; }
     .cta { padding: 22px; }
+    .kodia { grid-template-columns: 1fr; gap: 14px; padding: 24px; text-align: center; }
+    .kodia-btn { justify-self: center; }
     .cta .btn { width: 100%; }
     .contact-item { width: 100%; }
     .footer { flex-direction: column; gap: 14px; text-align: center; }

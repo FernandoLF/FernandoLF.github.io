@@ -160,7 +160,7 @@ function actualizar() {
         hudLevel.textContent = 'NIVEL FINAL · CONTACTO';
         header.style.setProperty('--hud-color', '#39ff88');
     } else if (pasó('servicios')) {
-        hudLevel.textContent = 'MISIÓN EXTRA · SERVICIOS';
+        hudLevel.textContent = 'MISIÓN EXTRA · KÓDIA';
         header.style.setProperty('--hud-color', '#00abf0');
     } else if (pasó('mapa')) {
         hudLevel.textContent = 'MAPA DEL PROYECTO';

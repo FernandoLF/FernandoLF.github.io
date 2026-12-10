@@ -2,16 +2,19 @@
 // y envía "señales" de luz por sus conexiones. Hecha con Three.js, sin modelos externos.
 import * as THREE from 'https://unpkg.com/three@0.170.0/build/three.module.js';
 
-const contenedor = document.getElementById('red-neuronal');
 const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-try {
-    iniciar();
-} catch (e) {
-    console.warn('No se pudo iniciar la red 3D:', e);
-}
+// Cada contenedor con data-red-neuronal recibe su propia red.
+// data-color y data-color2 cambian los colores de la capa exterior y del núcleo.
+document.querySelectorAll('[data-red-neuronal]').forEach(el => {
+    try {
+        iniciar(el, el.dataset.color || '#00abf0', el.dataset.color2 || '#bfefff');
+    } catch (e) {
+        console.warn('No se pudo iniciar la red 3D:', e);
+    }
+});
 
-function iniciar() {
+function iniciar(contenedor, color1, color2) {
     const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
     renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
     contenedor.appendChild(renderer.domElement);
@@ -23,8 +26,8 @@ function iniciar() {
     const red = new THREE.Group();
     escena.add(red);
 
-    const CELESTE = new THREE.Color('#00abf0');
-    const BLANCO = new THREE.Color('#bfefff');
+    const CELESTE = new THREE.Color(color1);
+    const BLANCO = new THREE.Color(color2);
 
     // ---- Nodos: dos capas (esfera exterior + núcleo) ----
     const nodos = [];
@@ -140,8 +143,9 @@ function iniciar() {
 
     const mouse = { x: 0, y: 0 };
     window.addEventListener('pointermove', e => {
-        mouse.x = (e.clientX / window.innerWidth) * 2 - 1;
-        mouse.y = (e.clientY / window.innerHeight) * 2 - 1;
+        const r = contenedor.getBoundingClientRect();
+        mouse.x = Math.max(-1, Math.min(1, ((e.clientX - r.left) / r.width) * 2 - 1));
+        mouse.y = Math.max(-1, Math.min(1, ((e.clientY - r.top) / r.height) * 2 - 1));
     }, { passive: true });
 
     let visible = true;

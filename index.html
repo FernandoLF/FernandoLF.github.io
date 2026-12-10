@@ -3,63 +3,316 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Portafolio web de Javier Fernando López, Ingeniero en Ciencias y Sistemas [Desarrollo de Aplicaciones y Sitios Web]">
-    <meta name="keywords" content="portafolio, desarrollador web, [Desarrollo de Aplicaciones y Sitios Web]">
+    <meta name="description" content="Javier Fernando López · Desarrollador de software potenciado con IA. Full stack .NET + Angular, SQL Server y Power BI.">
+    <meta name="keywords" content="desarrollador de software, full stack, .NET, Angular, SQL Server, Power BI, IA, software a la medida">
     <meta name="author" content="Javier Fernando López Flores">
     <meta name="robots" content="index, follow">
-    <script src="https://unpkg.com/boxicons@2.1.4/dist/boxicons.js"></script>
+    <meta property="og:title" content="Fernando López · Desarrollador de software potenciado con IA">
+    <meta property="og:description" content="Mi evolución en 5 niveles: del PC de escritorio al software con IA.">
+    <meta name="theme-color" content="#060f1c">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
     <link rel="stylesheet" href="css/indexPortafolio.css">
-    <title>Mi Portafolio</title>
+    <title>Fernando López · Desarrollador de software potenciado con IA</title>
 </head>
 <body>
     <header class="header">
-        <a href="#" class="logo">Fernando</a>
+        <div class="header-row">
+            <a href="#inicio" class="logo">Fernando<span>.</span></a>
 
-        <nav class="navbar">
-            <a href="#" class="active">Home</a>
-            <a href="#">Acerca de</a>
-            <a href="#">Servicios</a>
-            <a href="#">Portafolio</a>
-            <a href="#">Contacto</a>
-        </nav>
+            <button class="menu-btn" id="menu-btn" aria-label="Abrir menú" aria-expanded="false">
+                <i class='bx bx-menu'></i>
+            </button>
+
+            <nav class="navbar" id="navbar">
+                <a href="#inicio" class="active">Inicio</a>
+                <a href="#nivel-1">Mi historia</a>
+                <a href="#nivel-3">Proyectos</a>
+                <a href="#nivel-5">IA</a>
+                <a href="#servicios">Servicios</a>
+                <a href="#contacto">Contacto</a>
+            </nav>
+        </div>
+
+        <!-- Barra de progreso tipo terminal -->
+        <div class="hud" aria-hidden="true">
+            <span class="hud-prompt">&gt; fernando.exe</span>
+            <span class="hud-level" id="hud-level">INICIO</span>
+            <span class="hud-xp">XP <span class="hud-bar"><span id="hud-fill"></span></span> <b id="hud-pct">0%</b></span>
+        </div>
     </header>
 
-    <section class="home">
-        <div class="home-content">
-            <h1>Hola, Soy Fernando López</h1>
-            <h3>Ingeniero en Ciencias y Sistemas</h3>
-            <p>
-                Soy un ingeniero de desarrollo especializado en frontend y backend, 
-                con habilidades en automatización de despliegues usando GitHub Actions 
-                y en la optimización de código HTML con Emmet. Domino el uso de tecnologías 
-                web modernas para crear interfaces de usuario eficientes, y también tengo 
-                experiencia en configuración de estilos CSS avanzados y SEO. En backend, 
-                manejo la integración de Blazor en .NET Core MVC para mejorar la productividad 
-                y rendimiento de aplicaciones web, además de un buen conocimiento en la administración 
-                de hardware, incluyendo tipos y capacidades de discos duros. Mi enfoque siempre está 
-                en brindar soluciones completas y optimizadas tanto en el desarrollo de interfaces 
-                como en la lógica del servidor. Borrar al completar commit
-            </p>
-            <div class="btn-box">
-                <a href="#">Contrátame</a>
-                <a href="#">Hablemos</a>
+    <main>
+        <!-- ============ INICIO ============ -->
+        <section class="home" id="inicio">
+            <div class="home-content">
+                <p class="eyebrow">Hola, soy</p>
+                <h1>Fernando López</h1>
+                <h3>Desarrollador de software<br><span class="typed" id="typed">potenciado con IA</span><span class="cursor">|</span></h3>
+                <p class="lead">
+                    Full stack en .NET + Angular, SQL Server y Power BI. Trabajo con herramientas de IA
+                    para entregar más rápido y con mejor calidad sistemas que ordenan la operación de una empresa,
+                    <strong>de la bodega al dashboard.</strong>
+                </p>
+                <div class="btn-box">
+                    <a href="#nivel-1" class="btn"><i class='bx bx-play'></i> Iniciar recorrido</a>
+                    <a href="#contacto" class="btn btn-outline">Hablemos</a>
+                </div>
+                <div class="home-sci">
+                    <a href="https://github.com/FernandoLF" target="_blank" rel="noopener" aria-label="GitHub"><i class='bx bxl-github'></i></a>
+                    <a href="https://www.linkedin.com/in/fernando-l%C3%B3pez-flores-2038a2102/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class='bx bxl-linkedin'></i></a>
+                    <a href="mailto:FernandoLopez29@gmail.com" aria-label="Correo"><i class='bx bx-envelope'></i></a>
+                </div>
             </div>
-        </div>
 
-        <div class="home-sci">
-            <a href="#"><box-icon type='logo' name='github'></box-icon></a>
-            <a href="#"><box-icon type='logo' name='linkedin-square'></box-icon></a>
-            <a href="#"><box-icon type='logo' name='tiktok'></box-icon></a>
-        </div>
-    </section>
+            <div class="home-visual" aria-hidden="true">
+                <div class="red-3d" data-red-neuronal></div>
+                <div class="badge badge-1"><i class='bx bx-brain'></i> IA</div>
+                <div class="badge badge-2"><i class='bx bx-code-alt'></i> .NET + Angular</div>
+                <div class="badge badge-3"><i class='bx bx-data'></i> SQL Server</div>
+            </div>
 
-    <section>
-        <h2>Proyectos</h2>
-        <ul>
-            <li><a href="fe_qrCode/index.html" target="_blank">Código QR</a></li>
-            <li>pronto más proyectos...</li>
-        </ul>
-    </section>
+            <a href="#nivel-1" class="scroll-hint" aria-label="Bajar al nivel 1">
+                <span>Baja para jugar</span><i class='bx bx-chevrons-down'></i>
+            </a>
+        </section>
+
+        <!-- ============ RECORRIDO POR NIVELES ============ -->
+        <section class="journey" id="recorrido">
+            <svg class="cable" id="cable" aria-hidden="true">
+                <defs>
+                    <linearGradient id="cable-grad" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="1000">
+                        <stop offset="0%" stop-color="#39ff88"/>
+                        <stop offset="25%" stop-color="#ffb020"/>
+                        <stop offset="50%" stop-color="#00abf0"/>
+                        <stop offset="75%" stop-color="#a78bfa"/>
+                        <stop offset="100%" stop-color="#ff5fd2"/>
+                    </linearGradient>
+                    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+                        <feGaussianBlur stdDeviation="4" result="b"/>
+                        <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+                    </filter>
+                </defs>
+                <path class="cable-base" id="cable-base"/>
+                <path class="cable-lit" id="cable-lit" stroke="url(#cable-grad)" filter="url(#glow)"/>
+                <circle class="cable-packet" id="cable-packet" r="7" filter="url(#glow)"/>
+            </svg>
+
+            <!-- NIVEL 01 -->
+            <article class="level" id="nivel-1" style="--lv:#39ff88" data-level="NIVEL 01/05 · EL INICIO">
+                <div class="level-node"><span>01</span></div>
+                <div class="level-device">
+                    <div class="dev-crt">
+                        <div class="crt-monitor">
+                            <div class="screen screen-crt">
+<pre class="term" data-type><span class="p">C:\&gt;</span> echo "Hola mundo"
+Hola mundo
+<span class="p">C:\&gt;</span> git init
+Repositorio creado.
+<span class="p">C:\&gt;</span> start index.html
+<span class="ok">¡Funciona!</span></pre>
+                            </div>
+                        </div>
+                        <div class="crt-neck"></div>
+                        <div class="crt-foot"></div>
+                        <div class="tower"><span></span><span></span><i></i></div>
+                        <div class="keyboard"></div>
+                    </div>
+                </div>
+                <div class="level-info">
+                    <span class="level-tag">Nivel 01 · El inicio</span>
+                    <h2>Todo empezó en un PC de escritorio</h2>
+                    <p>Cursos, prueba y error, y la primera página que funcionó. Ahí aprendí que programar es resolver problemas, una línea a la vez.</p>
+                    <ul class="chips"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Git y GitHub</li></ul>
+                </div>
+            </article>
+
+            <!-- NIVEL 02 -->
+            <article class="level reverse" id="nivel-2" style="--lv:#ffb020" data-level="NIVEL 02/05 · LOS DATOS">
+                <div class="level-node"><span>02</span></div>
+                <div class="level-device">
+                    <div class="dev-db">
+                        <div class="lcd">
+                            <div class="screen screen-sql">
+<pre class="term" data-type><span class="p">SQL&gt;</span> SELECT cliente,
+       SUM(total) AS ventas
+  FROM ventas
+ GROUP BY cliente;
+<span class="ok">(128 filas · 0.03 s)</span></pre>
+                            </div>
+                        </div>
+                        <div class="lcd-stand"></div>
+                        <div class="db-stack">
+                            <div class="cyl"></div><div class="cyl"></div><div class="cyl"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="level-info">
+                    <span class="level-tag">Nivel 02 · Los datos</span>
+                    <h2>Descubrí que el corazón de todo sistema son sus datos</h2>
+                    <p>Aprendí a diseñarlos, consultarlos y hacerlos rápidos. Hoy una buena base de datos es lo primero que construyo.</p>
+                    <ul class="chips"><li>SQL Server</li><li>T-SQL</li><li>Procedimientos</li><li>Modelado dimensional</li><li>Columnstore</li></ul>
+                </div>
+            </article>
+
+            <!-- NIVEL 03 -->
+            <article class="level" id="nivel-3" style="--lv:#00abf0" data-level="NIVEL 03/05 · FULL STACK">
+                <div class="level-node"><span>03</span></div>
+                <div class="level-device">
+                    <div class="dev-laptop">
+                        <div class="laptop-lid">
+                            <div class="screen screen-code">
+                                <div class="editor-tabs"><span class="on">ProductosController.cs</span><span>app.ts</span></div>
+<pre class="term" data-type><span class="c">// API en .NET</span>
+<span class="k">[HttpGet</span>(<span class="s">"productos"</span>)<span class="k">]</span>
+<span class="k">public async</span> <span class="t">Task</span>&lt;<span class="t">IActionResult</span>&gt; Get()
+  =&gt; Ok(<span class="k">await</span> _repo.ListarAsync());
+
+<span class="c">// Interfaz en Angular</span>
+productos = <span class="t">signal</span>&lt;<span class="t">Producto</span>[]&gt;([]);</pre>
+                            </div>
+                        </div>
+                        <div class="laptop-base"></div>
+                    </div>
+                </div>
+                <div class="level-info">
+                    <span class="level-tag">Nivel 03 · Full stack</span>
+                    <h2>De la página al sistema completo</h2>
+                    <p>Pasé a construir sistemas de punta a punta: API en .NET, interfaz en Angular y base de datos, todo conectado.</p>
+                    <ul class="chips"><li>.NET (C#)</li><li>Web API</li><li>Dapper</li><li>Angular</li><li>Angular Material</li><li>Responsive</li></ul>
+                    <div class="mini-projects">
+                        <a href="https://github.com/FernandoLF/SistemaInventario" target="_blank" rel="noopener"><i class='bx bx-store'></i><span><b>Sistema de Inventario</b>Usuarios, roles y stock</span></a>
+                        <a href="https://github.com/FernandoLF/CentroMedico-Complete" target="_blank" rel="noopener"><i class='bx bx-plus-medical'></i><span><b>Centro Médico</b>BD, API y .NET MVC</span></a>
+                        <a href="https://github.com/FernandoLF/dotnet_10-mvc-plantilla" target="_blank" rel="noopener"><i class='bx bx-layer'></i><span><b>Plantilla MVC en capas</b>Base para proyectos .NET 10</span></a>
+                        <a href="https://github.com/FernandoLF/fe_qrCode" target="_blank" rel="noopener"><i class='bx bx-qr'></i><span><b>Tarjeta con QR</b>Maquetación frontend</span></a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- NIVEL 04 -->
+            <article class="level reverse" id="nivel-4" style="--lv:#a78bfa" data-level="NIVEL 04/05 · EN LA EMPRESA">
+                <div class="level-node"><span>04</span></div>
+                <div class="level-device">
+                    <div class="dev-desk">
+                        <div class="mon mon-side">
+                            <div class="screen screen-dash">
+                                <span class="dash-title">Inventario</span>
+                                <div class="donut"></div>
+                            </div>
+                        </div>
+                        <div class="mon mon-main">
+                            <div class="screen screen-dash">
+                                <span class="dash-title">Power BI · Ventas</span>
+                                <div class="bars"><i style="--h:45%"></i><i style="--h:70%"></i><i style="--h:55%"></i><i style="--h:85%"></i><i style="--h:65%"></i><i style="--h:95%"></i></div>
+                            </div>
+                        </div>
+                        <div class="mon mon-side">
+                            <div class="screen screen-deploy">
+<pre class="term" data-type><span class="p">$</span> git push
+<span class="ok">✓</span> build
+<span class="ok">✓</span> pruebas
+<span class="ok">✓</span> QA
+<span class="ok">→ PROD</span></pre>
+                            </div>
+                        </div>
+                        <div class="desk"></div>
+                    </div>
+                </div>
+                <div class="level-info">
+                    <span class="level-tag">Nivel 04 · En la empresa</span>
+                    <h2>Sistemas que ordenan la operación real</h2>
+                    <p>En la industria farmacéutica construyo una plataforma de inteligencia operativa que integra el ERP con módulos propios, y la llevo de DEV a QA y a producción.</p>
+                    <div class="mini-cards">
+                        <div><i class='bx bx-package'></i><b>WMS · Bodega</b><span>Compras, ubicaciones, tarimas con QR, picking, cuarentena y conteos, desde el teléfono en piso.</span></div>
+                        <div><i class='bx bx-line-chart'></i><b>Inteligencia de mercado</b><span>Millones de registros al mes, clasificados por reglas y listos para Power BI.</span></div>
+                        <div><i class='bx bx-cog'></i><b>Operación y finanzas</b><span>Mermas y rendimientos, envíos, estatus de órdenes, facturas y reserva de salas.</span></div>
+                    </div>
+                    <ul class="chips"><li>ERP TOTVS Protheus</li><li>Power BI</li><li>Docker</li><li>SignalR</li><li>SqlBulkCopy</li><li>xUnit · Vitest · Playwright</li></ul>
+                </div>
+            </article>
+
+            <!-- NIVEL 05 -->
+            <article class="level" id="nivel-5" style="--lv:#ff5fd2" data-level="NIVEL 05/05 · SOFTWARE CON IA">
+                <div class="level-node"><span>05</span></div>
+                <div class="level-device">
+                    <div class="dev-ai">
+                        <div class="ai-orb" data-red-neuronal data-color="#ff5fd2" data-color2="#9fe8ff"></div>
+                        <div class="screen screen-ai">
+<pre class="term" data-type><span class="p">&gt;</span> claude "crea el módulo de recepción"
+<span class="c">●</span> Analizando el requerimiento…
+<span class="c">●</span> Diseñando tablas y API…
+<span class="c">●</span> Escribiendo pruebas…
+<span class="ok">✓ Listo para mi revisión</span></pre>
+                        </div>
+                    </div>
+                </div>
+                <div class="level-info">
+                    <span class="level-tag">Nivel 05 · Hoy</span>
+                    <h2>Construyo software aplicando mi conocimiento e IA</h2>
+                    <p>Trabajo con agentes de IA que me ayudan a analizar, escribir, revisar y probar código. Yo pongo el criterio y el conocimiento del negocio; la IA, la velocidad.</p>
+                    <ul class="chips"><li>Claude Code</li><li>Agentes que revisan y prueban</li><li>Del requerimiento al código más rápido</li><li class="dashed">Python (Django) en crecimiento</li></ul>
+                </div>
+            </article>
+        </section>
+
+        <!-- ============ MAPA ============ -->
+        <section class="section" id="mapa">
+            <h2 class="heading">El mapa de <span>cada proyecto</span></h2>
+            <p class="section-intro">Así recorro cada sistema que construyo, de la idea a producción.</p>
+            <ol class="map">
+                <li class="here"><i class='bx bx-bulb'></i><b>Idea</b><span>Escucho tu proceso</span><em>Tu proyecto empieza aquí</em></li>
+                <li><i class='bx bx-palette'></i><b>Diseño</b><span>Pantallas y reglas claras</span></li>
+                <li><i class='bx bx-data'></i><b>Base de datos</b><span>El corazón del sistema</span></li>
+                <li><i class='bx bx-code-alt'></i><b>Desarrollo</b><span>.NET + Angular + IA</span></li>
+                <li><i class='bx bx-check-shield'></i><b>Pruebas</b><span>Escritorio y teléfono</span></li>
+                <li><i class='bx bx-rocket'></i><b>Producción</b><span>DEV → QA → PROD</span></li>
+            </ol>
+        </section>
+
+        <!-- ============ SERVICIOS ============ -->
+        <section class="section" id="servicios">
+            <h2 class="heading">Misión extra: <span>software para tu negocio</span></h2>
+            <p class="section-intro">Además desarrollo sitios web y software a la medida para negocios.</p>
+            <div class="cards">
+                <article class="card"><i class='bx bx-rocket'></i><h4>Landing pages</h4><p>Una página clara que presenta tu negocio y convierte visitas en clientes.</p></article>
+                <article class="card"><i class='bx bx-globe'></i><h4>Sitios informativos</h4><p>Tu empresa en internet, rápida y lista para verse bien en el teléfono.</p></article>
+                <article class="card"><i class='bx bx-cart'></i><h4>Tiendas en línea</h4><p>Catálogo, pedidos y pagos para vender todos los días.</p></article>
+                <article class="card"><i class='bx bx-calendar-check'></i><h4>Citas y gestión</h4><p>Sistemas para salones de belleza y clínicas médicas u odontológicas.</p></article>
+            </div>
+            <div class="cta">
+                <p>¿Tienes un proceso que hoy vive en <strong>Excel o en papel</strong>? <span>Lo convertimos en un sistema.</span></p>
+                <a href="#contacto" class="btn">Cuéntame tu idea</a>
+            </div>
+        </section>
+
+        <!-- ============ NIVEL FINAL: CONTACTO ============ -->
+        <section class="section" id="contacto">
+            <div class="final">
+                <span class="level-tag final-tag">Nivel final</span>
+                <h2 class="heading">Construyamos tu <span>próximo sistema</span></h2>
+                <div class="final-term">
+                    <div class="final-bar"><span></span><span></span><span></span><em>contacto.sh</em></div>
+<pre class="term" data-type><span class="p">&gt;</span> contactar --fernando
+Abriendo canales de contacto…
+<span class="ok">✓ Listo. Elige uno:</span></pre>
+                    <div class="contact">
+                        <a class="contact-item" href="mailto:FernandoLopez29@gmail.com"><i class='bx bx-envelope'></i><span>FernandoLopez29@gmail.com</span></a>
+                        <a class="contact-item" href="https://www.linkedin.com/in/fernando-l%C3%B3pez-flores-2038a2102/" target="_blank" rel="noopener"><i class='bx bxl-linkedin'></i><span>Fernando López Flores</span></a>
+                        <a class="contact-item" href="https://github.com/FernandoLF" target="_blank" rel="noopener"><i class='bx bxl-github'></i><span>FernandoLF</span></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>© <span id="year">2026</span> Javier Fernando López Flores</p>
+        <a href="#inicio" class="to-top" aria-label="Volver arriba"><i class='bx bx-up-arrow-alt'></i></a>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script type="module" src="js/red-neuronal.js"></script>
 </body>
 </html>
-

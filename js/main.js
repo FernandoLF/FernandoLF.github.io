@@ -19,7 +19,7 @@ navbar.querySelectorAll('a').forEach(a => a.addEventListener('click', cerrarMenu
 
 // ============ Texto del inicio que se escribe solo ============
 const typed = document.getElementById('typed');
-const words = ['potenciado con IA', 'full stack .NET + Angular', 'de bases de datos', 'a la medida de tu negocio'];
+const words = ['potenciado con IA', 'full stack .NET + Angular', 'de bases de datos', 'de banca y farmacéutica', 'a la medida de tu negocio'];
 
 if (!reduceMotion) {
     let w = 0, i = words[0].length, deleting = true;

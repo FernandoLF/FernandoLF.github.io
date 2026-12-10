@@ -208,8 +208,17 @@ ul, ol { list-style: none; }
     transform: translateY(-3px);
 }
 
+/* Red neuronal 3D */
+.red-3d {
+    width: 100%;
+    aspect-ratio: 1;
+    background: radial-gradient(circle, rgba(0, 171, 240, .18) 0%, transparent 62%);
+}
+
+.red-3d canvas { display: block; width: 100% !important; height: 100% !important; }
+
 /* Tarjeta de código */
-.home-visual { position: relative; justify-self: center; width: min(440px, 100%); min-width: 0; }
+.home-visual { position: relative; justify-self: center; width: min(520px, 100%); min-width: 0; }
 
 .code-card {
     background: linear-gradient(160deg, #0f2c42, #0a2133);
@@ -262,9 +271,9 @@ ul, ol { list-style: none; }
 }
 
 .badge i { color: var(--main); font-size: 1.15rem; }
-.badge-1 { top: -18px; right: -14px; animation-delay: -1s; }
-.badge-2 { bottom: 40px; left: -36px; animation-delay: -2.5s; }
-.badge-3 { bottom: -20px; right: 20px; animation-delay: -4s; }
+.badge-1 { top: 12%; right: 2%; animation-delay: -1s; }
+.badge-2 { top: 48%; left: -4%; animation-delay: -2.5s; }
+.badge-3 { bottom: 10%; right: 6%; animation-delay: -4s; }
 
 @keyframes float {
     0%, 100% { transform: translateY(0); }
@@ -579,8 +588,8 @@ ul, ol { list-style: none; }
     .home { padding: 110px 6vw 60px; gap: 40px; }
     .btn { flex: 1; min-width: 0; padding: 0 12px; }
     .steps { grid-template-columns: repeat(2, 1fr); }
-    .badge-2 { left: -6px; }
-    .badge-1 { top: -26px; right: auto; left: 50%; transform: translateX(-50%); animation: none; }
+    .badge-2 { left: 0; }
+    .badge-1 { right: 0; }
     .code-card pre { font-size: .8rem; }
     .cta { padding: 22px; }
     .cta .btn { width: 100%; }

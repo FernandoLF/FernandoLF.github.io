@@ -35,7 +35,7 @@ onScroll();
 
 // Texto que se escribe solo
 const typed = document.getElementById('typed');
-const words = ['Full Stack', '.NET + Angular', 'de datos y Power BI', 'de soluciones a la medida'];
+const words = ['potenciado con IA', 'full stack .NET + Angular', 'de datos y Power BI', 'a la medida de tu negocio'];
 const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 if (!reduceMotion) {
